@@ -51,6 +51,11 @@ O notebook chega ao período `r = 4` no simulador. O cálculo dos fatores acima 
 > [!IMPORTANT]
 > Os notebooks em `quantico/shor/` reaproveitam o período de N = 15 em outros números, que são primos e não são fatorados. Por isso os tempos exibidos não medem fatoração, e a conclusão de ganho exponencial do [artigo](docs/artigo/sict) não é sustentada por este código. O artigo foi mantido como registro histórico.
 
+## Publicações
+
+- SILVA, E.; RIBEIRO, L.; EMBOAVA, S.; MIANO, M. [*Análise comparativa entre crivo quadrático e algoritmo quântico de Shor aplicado à criptografia*](https://artigos.fatecseg.com.br/index.php/fatecseg/article/view/119). FatecSeg, Congresso de Segurança da Informação, 2023.
+- RIBEIRO, L. R.; SILVA, E. G.; EMBOAVA, S. G. R.; MIANO, M. G. V. [*Fatoração com algoritmo de Shor usando abordagens clássica e quântica*](https://bt.fatecsp.br/media/bulletins/bt56v1.pdf#page=73). Resumos do 25º SICT, Boletim Técnico da FATEC São Paulo, v. 56, 2023.
+
 ## Por onde começar
 
 | Quero ver | Arquivo |
