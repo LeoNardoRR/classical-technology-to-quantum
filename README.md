@@ -1,4 +1,4 @@
-<img src="img/computer.jpg">
+<img src="docs/img/computer.jpg">
 
 # Da computação clássica à quântica
 
@@ -6,23 +6,31 @@ Iniciação científica na [FATEC Americana](https://www.fatec.edu.br/), orienta
 
 ## O que o projeto mostra (e o que não mostra)
 
-- **Funciona:** circuito de Shor em Q# (QFT, soma e exponenciação modular), com busca de período em simulador para **N=15, a=7**, que retorna período 4.
-- **Não conclusivo:** a comparação de tempos entre abordagem clássica e quântica. Nos notebooks de `SICT/shor-q#/result/`, o período de N=15 é reaproveitado em outros números (primos), que não são fatorados.
-- **Ressalva sobre o artigo:** a conclusão de ganho exponencial em [`SICT/artigos`](SICT/artigos) não é sustentada pelo código deste repositório. O artigo foi mantido como registro histórico.
+- **Funciona:** busca de período do algoritmo de Shor em Q# (adaptada do [código de tsmatz](referencias/tsmatz-quantum-algorithms)), executada em simulador para **N=15, a=7**, que retorna período 4.
+- **Não conclusivo:** a comparação de tempos entre abordagem clássica e quântica. Nos notebooks de `quantico/shor/`, o período de N=15 é reaproveitado em outros números (primos), que não são fatorados.
+- **Ressalva sobre o artigo:** a conclusão de ganho exponencial em [`docs/artigo/sict`](docs/artigo/sict) não é sustentada pelo código deste repositório. O artigo foi mantido como registro histórico.
 
 ## Estrutura
 
-| Pasta | Conteúdo |
-| --- | --- |
-| `SICT/shor-q#/result` | Notebooks principais (Q#) e fatoração clássica em Python |
-| `SICT/shor-q#/tests` | Rascunhos e experimentos |
-| `SICT/fermat-java` | Fatoração por **divisão por tentativa** (apesar do nome, não é o método de Fermat); com 128 e 256 bits, na prática não termina |
-| `SICT/fermat-q#` | Divisão por tentativa em Q# |
-| `SICT/shor-java` | Exemplo de Shor em Python/Qiskit (API antiga, não verificado) |
-| `SICT/artigos`, `research` | Artigo e textos de pesquisa |
-| `FATECSEG` | Exercícios de criptografia: bcrypt, RSA e fatoração clássica |
-| `quantum` | Primeiros testes com qubits |
-| `Web` | Esboço de interface, sem ligação com o algoritmo |
+```text
+quantico/
+  shor/              notebooks principais (Q#), exemplo em Qiskit e rascunhos
+  primeiros-passos/  primeiros testes com qubits
+classico/
+  python/            fatoração por divisão por tentativa
+  java/              idem, de 16 a 256 bits (128 e 256 na prática não terminam)
+  qsharp/            idem, em Q#
+criptografia/        bcrypt, RSA e arquivos de banco de dados
+analise/             gráfico comparativo (incompleto)
+referencias/         código de terceiros usado no estudo
+docs/
+  artigo/            versões do artigo e apresentações (SICT e FatecSeg)
+  pesquisa/          textos de pesquisa
+  capturas/          capturas de tela
+web/                 esboço de interface, sem ligação com o algoritmo
+```
+
+Apesar do nome antigo ("Fermat"), os códigos clássicos fazem divisão por tentativa. O exemplo em Qiskit usa uma API antiga e não foi verificado.
 
 ## Como executar
 
@@ -35,11 +43,11 @@ Os notebooks usam versões antigas do QDK (`%%qsharp`, `.simulate`) e do Qiskit;
 Demonstração de bcrypt (precisa de um MySQL local):
 
 ```bash
-pip install -r FATECSEG/blowfish/requirements.txt
+pip install -r criptografia/bcrypt/requirements.txt
 ```
 
 ```bash
-DB_PASSWORD=sua_senha python FATECSEG/blowfish/blowfish.py
+DB_PASSWORD=sua_senha python criptografia/bcrypt/blowfish.py
 ```
 
 ## Equipe
