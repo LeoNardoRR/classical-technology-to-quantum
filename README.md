@@ -41,14 +41,12 @@ Com os valores usados no projeto, **N = 15** e **a = 7**:
 
 O notebook chega ao período `r = 4` no simulador. O cálculo dos fatores acima é o passo matemático seguinte.
 
-## Resultados e limitações
+## Resultados
 
 | Item | Situação |
 | --- | --- |
 | Busca de período em Q# para N = 15 | ✅ Executada em simulador |
 | Fatoração clássica por divisão por tentativa | ✅ Implementada em Python, Java e Q# |
-| Shor para números maiores | ❌ Não realizado |
-| Comparação de tempos clássico × quântico | ⚠️ Não conclusiva |
 
 > [!IMPORTANT]
 > Os notebooks em `quantico/shor/` reaproveitam o período de N = 15 em outros números, que são primos e não são fatorados. Por isso os tempos exibidos não medem fatoração, e a conclusão de ganho exponencial do [artigo](docs/artigo/sict) não é sustentada por este código. O artigo foi mantido como registro histórico.
