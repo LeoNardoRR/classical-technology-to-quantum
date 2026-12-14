@@ -53,8 +53,8 @@ O notebook chega ao período `r = 4` no simulador. O cálculo dos fatores acima 
 
 ## Publicações
 
-- SILVA, E.; RIBEIRO, L.; EMBOAVA, S.; MIANO, M. [*Análise comparativa entre crivo quadrático e algoritmo quântico de Shor aplicado à criptografia*](https://artigos.fatecseg.com.br/index.php/fatecseg/article/view/119). FatecSeg, Congresso de Segurança da Informação, 2023.
-- RIBEIRO, L. R.; SILVA, E. G.; EMBOAVA, S. G. R.; MIANO, M. G. V. [*Fatoração com algoritmo de Shor usando abordagens clássica e quântica*](https://bt.fatecsp.br/media/bulletins/bt56v1.pdf#page=73). Resumos do 25º SICT, Boletim Técnico da FATEC São Paulo, v. 56, 2023.
+- SILVA, E.; RIBEIRO, L.; EMBOAVA, S.; MIANO, M. [*Análise comparativa entre crivo quadrático e algoritmo quântico de Shor aplicado à criptografia*](https://artigos.fatecseg.com.br/index.php/fatecseg/article/view/119). III FatecSeg, Congresso de Segurança da Informação, 2023. ([cópia em PDF](docs/publicacoes/2023-fatecseg-crivo-quadratico-vs-shor.pdf))
+- RIBEIRO, L. R.; SILVA, E. G.; EMBOAVA, S. G. R.; MIANO, M. G. V. [*Fatoração com algoritmo de Shor usando abordagens clássica e quântica*](https://bt.fatecsp.br/media/bulletins/bt56v1.pdf#page=73). Resumos do 25º SICT, Boletim Técnico da FATEC São Paulo, v. 56, 2023. ([cópia em PDF](docs/publicacoes/2023-sict-fatoracao-com-shor.pdf))
 
 ## Por onde começar
 
@@ -79,6 +79,7 @@ criptografia/        bcrypt, RSA e arquivos de banco de dados
 analise/             gráfico comparativo (incompleto)
 referencias/         código de terceiros usado no estudo
 docs/
+  publicacoes/       versões publicadas, em PDF
   artigo/            versões do artigo e apresentações (SICT e FatecSeg)
   pesquisa/          textos de pesquisa
   capturas/          capturas de tela
